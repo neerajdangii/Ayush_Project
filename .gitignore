@@ -24,3 +24,5 @@ db.sqlite3
 .DS_Store
 .env.prod
 .env
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
